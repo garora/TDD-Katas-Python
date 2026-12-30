@@ -158,6 +158,23 @@ Practice converting positive integers to Roman numerals with `get_roman_numeral(
 ```powershell
 python -m unittest discover -s "src/Roman Numeral" -p "roman_test.py" -v
 ```
+## Natural Order String Sorting
+
+**Files:** [natural_sort.py](NaturalSort/natural_sort.py) and [test_natural_sort.py](NaturalSort/test_natural_sort.py)
+
+`natural_sort(values)` returns a new list. For example, `natural_sort(["file10", "file2", "file1"])`
+returns `["file1", "file2", "file10"]`. You can also use `sorted(values, key=natural_sort_key)`.
+
+- Compare text case-sensitively and each run of decimal digits by value: `v2.3` precedes `v2.10`.
+- Leading zeroes do not change a run's value. Later parts can still decide the order. Equal keys such as `x02` and `x2` keep their input order.
+- Pass a sequence of strings, such as a list or tuple. A bare string, bytes, a non-sequence or a non-string element raises `TypeError`.
+
+Run from the repository root:
+
+```sh
+python -m unittest discover -s src/NaturalSort -p test_natural_sort.py -v
+```
+
 ## Prerequisites and Setup
 
 - Install Python 3.11 or newer for your operating system. The project uses only the Python standard library; no third-party Python packages, `pip install`, Node.js, or npm packages are required. Verify with `python --version` on Windows or `python3 --version` on macOS/Linux. On Windows, `py -3` can be used instead if the Python launcher is installed and configured.
@@ -192,7 +209,7 @@ For each behavior, follow the red-green-refactor cycle:
 For broader kata requirements and optional challenges, see [KatasReadMe.md](../KatasReadMe.md). Repository-wide contribution guidance is in [README.md](../README.md).
 ## Future Kata Catalog
 
-The complete catalog below is retained from the companion TDD-Katas repository as the backlog for future Python implementations. The currently implemented katas are **Recently Used List**, **String Sum**, **String Calculator**, **Bowling Game**, **FizzBuzz**, **OddEven**, **Prime Factor**, **PrimeComposite**, **Calc Stats**, and **Roman Numeral**. Requirements, function signatures, and project-file references that are specific to another language should be adapted to idiomatic Python when implementing each planned kata.
+The complete catalog below is retained from the companion TDD-Katas repository as the backlog for future Python implementations. The currently implemented katas are **Recently Used List**, **String Sum**, **String Calculator**, **Bowling Game**, **FizzBuzz**, **OddEven**, **Prime Factor**, **PrimeComposite**, **Calc Stats**, **Roman Numeral**, and **Natural Order String Sorting**. Requirements, function signatures, and project-file references that are specific to another language should be adapted to idiomatic Python when implementing each planned kata.
 
 For the existing Recently Used List kata, the catalog also includes an external Python walkthrough: [video tutorial](http://medrela.com/rul-kata).
 
