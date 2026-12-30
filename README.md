@@ -59,6 +59,7 @@ python3 -m unittest discover -s "src/FizzBuzz" -p "test_fizz_buzz.py" -v
 - [OddEven](src/OddEven/)
 - [Prime Factor](src/Prime%20Factor/)
 - [Roman Numeral](src/Roman%20Numeral/)
+- [Natural Order String Sorting](src/NaturalSort/)
 
 The source-level guide contains kata-specific APIs, examples, and test commands: [src/README.md](src/README.md).
 
